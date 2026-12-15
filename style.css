@@ -1,0 +1,69 @@
+body {
+  font: 18px/1.6 system-ui, sans-serif;
+  margin: 0;
+  color: #17212b;
+  background-color: black;
+}
+
+main,
+header,
+footer {
+  max-width: 56rem;
+  margin: auto;
+  padding: 1rem
+}
+
+main h1
+{
+  color: greenyellow;
+}
+main label
+{
+  color: blueviolet;
+}
+main p
+{
+  color: red;
+}
+input,
+button {
+  font: inherit;
+  padding: .6rem;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+input
+{
+  border-radius: 8px;
+  border: 2px solid blueviolet;
+}
+button {
+  cursor: pointer;
+  background-color: blueviolet;
+  border-radius: 12px;
+  border: none;
+  padding: 12px;
+  margin: 12px;
+  width: 100px;
+}
+
+img {
+  max-width: 100%;
+  height: auto
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1rem
+}
+
+.card {
+  padding: 1rem;
+  background: #f4f4f4
+}
+
+:focus-visible {
+  outline: 3px solid #154c79;
+  outline-offset: 3px
+}
